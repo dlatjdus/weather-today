@@ -3,10 +3,7 @@ import  useFetch  from '../hooks/useFetch'
 import { type ForecastResponse } from '../types/forecast.ts';
 import { getForecastByCity } from "../api/weather"
 import { useOutletContext } from 'react-router-dom'; 
-
-type OutletContext = {
-    city: string;
-}
+import { type OutletContext } from '../types/outletContext.ts';
 
 export default function ForecastPage() {
     const { city } = useOutletContext<OutletContext>();
